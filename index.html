@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="/style.css">
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); } -->
+  </style>
+</head>
+<body class="">
+<!-- 
+  Features
+  Company
+  Careers
+  About
+
+  Login
+  Register
+
+  Make remote work
+
+  Get your team in sync, no matter your location. Streamline processes, 
+  create team rituals, and watch productivity soar.
+
+  Learn more
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+  <header class="mx-auto container w-11/12 py-6">
+    <div class="flex flex-row justify-between items-center md:justify-start md:gap-8">
+        <img src="/images/logo.svg" alt="logo">
+<div class="flex flex-row">
+  <img class="md:hidden lg:hidden"src="/images/icon-menu.svg" alt="iconic">
+  <nav class="hidden md:flex md:flex-row md:gap-61 lg:gap-150 md:items-center">
+  <ul class="flex flex-row md:text-[hsl(0,0%,8%)] md:text-lg lg:gap-10 md:gap-2 gap-5">
+    <li><a href="#">Features</a></li>
+    <li><a href="#">Company</a></li>
+    <li><a href="#">Careers</a></li>
+    <li><a href="#">About</a></li>
+  </ul>
+
+  <ul class="flex flex-row gap-5 items-center justify-center">
+    <li><a href="#">login</a></li>
+    <button class="rounded-lg border-2 p-1">Register</button>
+  </ul>
+  
+  </nav>
+</div>
+    </div>
+  </header>
+
+  <main class="flex md:flex-col md:justify-start items-center mx-auto container lg:gap-15 w-11/12 mb-10 ">
+    <div class="flex flex-col items-center justify-center  md:flex-row-reverse md:mt-30 mx:auto md:w-11/12 md:gap-26 lg:gap-70 ">
+      <div>
+      <img class="hidden md:block md:max-w-[400px]" src="/images/image-hero-desktop.png" alt="mrhero">
+      <img class="md:hidden" src="/images/image-hero-mobile.png" alt="brohero">
+      </div>
+      <div class="flex flex-col items-center md:items-start md:w-60 md:justify-start justify-center lg:gap-10 gap-10">
+        
+     <h1 class="text-[40px] pt-5 font-bold text-center md:font-8xl md:text-start md:w-[20rem] lg:text-6xl lg:w-[370px]"> Make remote work</h1>
+     <p class="text-center w-89 md:text-start px-7 md:px-0  text-[hsl(0,0%,41%)]  md:w-75">Get your team in sync, no matter your location. Streamline processes, 
+  create team rituals, and watch producivity soar.
+</p>
+
+<button class="rounded-lg border-2 px-8 py-2 mx-auto md:mx-0 text-white bg-black">Learn more</button>
+
+<div class="flex md:flex-row items-center gap-4 lg:gap-4 justify-center lg:pt-5 pt-10 px-6 md:mt-10 lg:pl-35">
+<img src="/images/client-databiz.svg" alt="data">
+<img src="/images/client-audiophile.svg" alt="audio">
+<img src="/images/client-meet.svg" alt="meet">
+<img src="/images/client-maker.svg" alt="maker">
+</div>
+</div>
+    </div>
+
+    
+      
+    
+  </main>
+</body>
+</html>
